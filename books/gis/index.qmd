@@ -1,0 +1,25 @@
+---
+title: "GIS 空间分析与地理空间智能"
+order: 0
+sidebar: gisbook
+listing:
+  id: chapter-list
+  contents:
+    - "*.qmd"
+    - "!index.qmd"
+  type: default
+  sort: "order asc"
+  fields: [title]
+toc: false
+---
+
+本书持续更新。每章采用学习目标、方法原理、R 实现、云南案例、结果解释与练习的统一结构。
+
+## 已发布章节
+
+::: {#chapter-list}
+:::
+
+## 后续建设方向
+
+坐标系统、矢量与栅格、DEM、空间插值、空间自相关、遥感、流域与城乡空间。

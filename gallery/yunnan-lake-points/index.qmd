@@ -1,0 +1,12 @@
+---
+title: "滇中湖泊参考点图"
+date: 2026-12-15
+categories: [近似点位]
+image: cover.svg
+---
+
+![Teaching illustration](cover.svg)
+
+示例图件，非真实科研成果。
+
+[阅读制作方法](../../posts/yunnan-lake-points/index.qmd)
