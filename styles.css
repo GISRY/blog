@@ -1,0 +1,29 @@
+:root { --bs-body-color:#263b32; --bs-link-color:#078d43; --bs-link-hover-color:#246c94; }
+body { line-height:1.8; color:#263b32; }
+a { color:#078d43; }
+.navbar { border-bottom:1px solid #dce8e0; }
+.navbar-logo { max-height:48px; width:auto; mix-blend-mode:multiply; }
+.navbar-title { font-weight:700; font-size:1.22rem; line-height:1.35; }
+.navbar-title::after { content:"Dr. Yang’s Yunnan Data Insights in GIS & R"; display:block; font-size:.63rem; font-weight:400; color:#617069; }
+.navbar .nav-link.active { color:#079d49!important; background:#e3f6e9; border-radius:24px; }
+.quarto-title h1 { letter-spacing:-.035em; }
+.hero { display:grid; grid-template-columns:1.2fr 1fr; gap:26px; align-items:center; padding:25px; margin:0 0 26px; background:linear-gradient(110deg,#fff,#eaf8ee); border-radius:10px; }
+.hero h2 { border:0; margin:8px 0 12px; font-size:clamp(27px,4vw,46px); font-weight:750; border-left:5px solid #07a94f; padding-left:12px; }
+.hero h2 strong { color:#07a94f; }
+.hero .heroimg img { width:100%; max-height:245px; object-fit:cover; border-radius:9px; }
+.hero .heroimg p { margin:0; }
+.hero .eyebrow { font-size:.72rem; letter-spacing:1.3px; color:#078d43; font-weight:700; }
+.hero .pills { color:#078d43; font-size:.84rem; font-weight:600; }
+h2 { color:#263b32; }
+.quarto-listing .card { border:1px solid #dce8e0; border-radius:9px; overflow:hidden; box-shadow:0 3px 12px #23483308; }
+.quarto-listing .card-title { font-weight:650; }
+.listing-category { color:#078d43!important; border-color:#cde9d5!important; }
+.bookgrid,.homeinfo { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:18px 0 26px; }
+.homeinfo { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.booktile,.infotile { border:1px solid #cfe5d5; border-radius:9px; padding:18px; background:#f5fbf6; }
+.booktile h3,.infotile h3 { margin-top:0; font-size:1.2rem; }
+.booktile .volume { color:#078d43; font-size:.72rem; letter-spacing:1.2px; }
+pre.sourceCode { border:1px solid #dce8e0; border-radius:6px; }
+figcaption,.caption { color:#61766b; font-size:.8rem; }
+@media(max-width:800px){.hero,.homeinfo {grid-template-columns:1fr}.navbar-title::after{font-size:.58rem}}
+@media(max-width:520px){.bookgrid{grid-template-columns:1fr}.hero{padding:15px}}

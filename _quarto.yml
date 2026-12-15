@@ -1,0 +1,49 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets/**
+    - posts/**/*.csv
+    - posts/**/*.R
+
+website:
+  title: "杨博士数说云境"
+  search: true
+  navbar:
+    logo: assets/gisr-logo.png
+    logo-alt: "GIS&R 标志"
+    background: "#f7f9f8"
+    foreground: "#263b32"
+    left:
+      - text: Blog 博客
+        href: index.qmd
+      - text: 电子书
+        href: books.qmd
+    right:
+      - text: 关于
+        href: about.qmd
+      - text: 联系 · 交流合作
+        href: contact.qmd
+      - text: ♡ 捐赠
+        href: support.qmd
+  sidebar:
+    - id: rbook
+      title: "R 语言统计分析与科研绘图"
+      style: docked
+      contents:
+        - auto: books/r
+    - id: gisbook
+      title: "GIS 空间分析与地理空间智能"
+      style: docked
+      contents:
+        - auto: books/gis
+  page-footer: "杨博士数说云境 · Dr. Yang’s Yunnan Data Insights in GIS & R · JUST DO GROUP"
+
+lang: zh
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    code-copy: true
+    link-external-newwindow: true

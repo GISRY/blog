@@ -1,0 +1,12 @@
+---
+title: 云南地图与可视化作品
+listing:
+  contents: gallery
+  type: grid
+  grid-columns: 3
+  categories: true
+  sort: "date desc"
+toc: false
+sidebar: false
+---
+作品与博客相互关联。当前收录近似点位图、合成统计图和概念地形插图，非实测地图成果。
